@@ -309,12 +309,12 @@ The Issue I faced is that in the [Datahub deployment](https://docs.datahub.com/d
 ## Resources
 Below are useful links and references for deploying DataHub on Azure Kubernetes Service (AKS):
 
-**Official DataHub Documentation:** https://docs.datahubproject.io
+**[Official DataHub Documentation](https://docs.datahub.com/docs/deploy/azure)**
 
-**Azure Kubernetes Service (AKS) Docs:** https://learn.microsoft.com/en-us/azure/aks
+**[Azure Kubernetes Service (AKS) Docs](https://learn.microsoft.com/en-us/azure/aks)**
 
-**Helm Documentation:** https://helm.sh/docs/
+**[Helm Documentation](https://helm.sh/docs/)
 
-**Azure CLI Reference:** https://learn.microsoft.com/en-us/cli/azure
+**[Azure CLI Reference] (https://learn.microsoft.com/en-us/cli/azure)
 
-**Kubernetes Documentation:** https://kubernetes.io/docs/
+**[Kubernetes Documentation](https://kubernetes.io/docs/)
